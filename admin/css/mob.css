@@ -1,0 +1,287 @@
+/*-----------------------------------------
+ [MASTER STYLE SHEET]
+ * Project: Lava Material Admin Panel Template
+ * Version: v1.1.1
+ * Copyright 2017-2020 rn53themes
+ * Last Changes: 03/09/2016
+ * Author: RN53 Themes
+ * Email:      rn53themes@gmail.com
+ * Website:    http://www.rn53themes.net 
+ -----------------------------------------------*/
+ 
+/*-------------------------------------------------------*/
+/* When the browser is between 0px and 1180px wide,below css will be applied.
+/*-------------------------------------------------------*/
+
+@media screen and (max-width: 1180px) {}
+/*-------------------------------------------------------*/
+/* When the browser is between 0px and 992px wide,below css will be applied.
+/*-------------------------------------------------------*/
+
+@media screen and (max-width: 992px) {
+    .tab-hide {
+        display: none;
+    }
+    .sb2-1 {
+        width: 240px;
+        height: 100%;
+        position: fixed;
+        top: 0px;
+        box-shadow: 10px 50px 100px rgba(0, 0, 0, 0.8);
+        z-index: 9999;
+        left: -350px;
+        overflow: scroll;
+    }
+    .sb1-1 {
+        padding: 15px;
+    }
+    .sb2-2 {
+        width: 100%;
+        padding: 1px 14px 16px;
+        margin-left: 0% !important;
+    }
+    .tab-menu {
+        display: inline-block;
+        color: #fff;
+        background: #0e76a8;
+        padding: 5px 8px;
+        cursor: pointer;
+        font-size: 18px;
+        border-radius: 2px;
+    }
+    .sb1 {
+        position: fixed;
+        width: 100%;
+        top: 0px;
+    }
+    .logo img {
+        width: 60%;
+    }
+    .db-2 ul li {
+        width: 50%;
+    }
+    .sp-top-30 {
+        margin-top: 30px;
+    }
+    .blog-login{
+        position: relative;
+        min-height: 100vh;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 18px 14px;
+    }
+    .blog-login-in {
+        width: 86%;
+        margin: 0;
+    }
+}
+/*-------------------------------------------------------*/
+/* When the browser is between 0px and 768px wide,below css will be applied.
+/*-------------------------------------------------------*/
+
+@media screen and (max-width: 767px) {
+    .mob-hide {
+        display: none;
+    }
+    .top-user-pro {
+        float: right;
+        padding: 18px 0px;
+    }
+    .db-2 ul li {
+        width: 100%;
+    }
+    .sb2-2 {
+        padding: 74px 10px 12px !important;
+    }
+    .sb2 {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .blog-login{
+        min-height: 100vh;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px 12px;
+    }
+    .blog-login-in{
+        width: 88%;
+        margin: 0;
+        padding: 34px 26px;
+    }
+    .tab-list > li > a span {
+        display: none;
+    }
+    .tab-list > li > a i {
+        width: 18px;
+        color: #0e76a8;
+        margin-right: 0px;
+        text-align: center;
+    }
+}
+
+/* Admin dashboard + tables mobile polish */
+@media screen and (max-width: 992px) {
+    .analytics-shell {
+        padding: 12px !important;
+    }
+    .kpi-grid {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+    .kpi-card {
+        min-height: 84px !important;
+    }
+    .analytics-grid,
+    .bottom-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .panel {
+        padding: 12px !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .content,
+    .wrap,
+    .dashboard-table {
+        padding: 14px !important;
+        margin: 18px 0 !important;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+    table::-webkit-scrollbar {
+        height: 0;
+    }
+    .table-wrap {
+        scrollbar-width: none;
+    }
+    .table-wrap::-webkit-scrollbar {
+        height: 0;
+    }
+    .table-wrap {
+        padding-right: 0 !important;
+    }
+    .table-wrap table {
+        width: max-content;
+        min-width: 100%;
+    }
+
+    th, td {
+        font-size: 1rem !important;
+    }
+}
+/*-------------------------------------------------------*/
+/* When the browser is between 0px and 481px wide,below css will be applied.
+/*-------------------------------------------------------*/
+
+@media screen and (max-width: 481px) {}
+
+/*-------------------------------------------------------*/
+/* Global admin panel responsive fixes
+/*-------------------------------------------------------*/
+
+.sb2 {
+    margin-top: 14px;
+    padding-top: 70px; /* ensure content stays below the fixed header */
+}
+
+.sb2 .row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.sb2-2 {
+    width: calc(100% - 240px);
+    margin-left: 240px;
+    padding: 0px 24px 24px; /* match the new top gap */
+    border-left: 0;
+    overflow-x: hidden;
+    min-height: calc(100vh - 70px);
+}
+
+.sb2-2 table {
+    width: 100%;
+}
+
+.sb2-2 .content,
+.sb2-2 .wrap,
+.sb2-2 .dashboard-table {
+     margin: 25px 0;
+    max-width: 100%;
+}
+
+.sb2-2 img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 992px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .sb2 {
+        margin-top: 0;
+    }
+
+    .sb2-2 {
+        width: 100% !important;
+        margin-left: 0 !important;
+        padding: 74px 12px 16px !important;
+        min-height: calc(100vh - 56px);
+    }
+
+    .sb2-2 table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+
+  .sb2-2 .content,
+  .sb2-2 .wrap,
+  .sb2-2 .dashboard-table {
+      margin: 12px 0 !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+    .sb1 .row {
+        min-height: 56px;
+    }
+
+      .sb2-2 {
+          padding: 74px 10px 12px !important;
+      }
+
+    .content-header,
+    .head-row,
+    .actions,
+    .qa-buttons {
+        flex-wrap: wrap;
+    }
+
+    .actions .btn,
+    .qa-buttons .qa-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .sb2-2 .content,
+    .sb2-2 .wrap,
+    .sb2-2 .dashboard-table {
+        padding: 14px !important;
+    }
+}
+

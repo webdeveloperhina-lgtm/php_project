@@ -1,0 +1,5 @@
+[26-Mar-2026 18:01:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'advocate_db.inquiries' doesn't exist in C:\xampp\htdocs\advocate2\send.php:86
+Stack trace:
+#0 C:\xampp\htdocs\advocate2\send.php(86): mysqli->prepare('INSERT INTO inq...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advocate2\send.php on line 86
